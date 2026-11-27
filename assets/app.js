@@ -1,0 +1,2 @@
+document.querySelectorAll('.menue').forEach(b=>b.addEventListener('click',()=>{const n=document.querySelector('.nav');n.classList.toggle('offen');b.setAttribute('aria-expanded',n.classList.contains('offen'))}));
+document.querySelectorAll('.video button').forEach(b=>b.addEventListener('click',()=>{const id=b.dataset.id;const f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0';f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.title=b.getAttribute('aria-label');b.replaceWith(f)}));

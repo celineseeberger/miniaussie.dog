@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://miniaussie.dog/sitemap.xml
